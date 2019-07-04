@@ -1,7 +1,5 @@
 # SiblingGWAS
 
-Scripts for running GWAS using siblings to estimate Within-Family (WF) and Between-Family (BF) effects of genetic variants on continuous traits. Allows the inclusion of more than two siblings from one family.
-
 <b> INPUT FILES required: </b>
 1) Imputed genotype data in PLINK binary format (.bed .bim .fam). <br/>
 <br/>
