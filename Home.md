@@ -2,4 +2,4 @@ Scripts for running GWAS using siblings to estimate Within-Family (WF) and Betwe
 
 Any queries to Laurence Howe laurence.howe@bristol.ac.uk
 
-Note scripts were adapted from scripts by Gibran Hemani & Sean Lee.
+Scripts were adapted from previous work by Gibran Hemani & Sean Lee.
