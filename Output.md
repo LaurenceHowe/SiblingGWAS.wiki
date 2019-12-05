@@ -6,4 +6,7 @@ b) Phenotype summary file: <br>
 > ./SiblingGWAS/results/02
 
 c) INFO file:
-A required file for the pipeline which contains information on MAF and INFO.
+A required file for the pipeline which contains information on MAF and INFO. <br>
+
+When you are ready to upload data, please email Laurence.Howe@bristol.ac.uk and a SFTP link will be arranged!
+
